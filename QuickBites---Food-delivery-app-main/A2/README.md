@@ -66,6 +66,10 @@ npm run dev
 
 ## Team Contributions
 
-| Name | Contribution |
-|------|--------------|
-| Add names and roles here | |
+| Name | Roll No | Contribution |
+|------|---------|--------------|
+|Gullapalli Kavya Durga Sri | 24110125 | Implemented the B+ Tree indexing engine, including insertion, deletion, search, and range query operations. |
+| Modalavalasa Anusha| 24110206 | Developed the performance benchmarking and visualization framework, comparing B+ Tree with BruteForceDB using execution time and memory analysis.|
+|Pravallika Matha| 24110198 | Integrated the SQL database with the backend, implementing database connectivity, CRUD operations, and API interaction with the application.|
+|Poladasu Tanmai Manjula | 24110261 | Developed the authentication, Role-Based Access Control (RBAC), audit logging, and SQL indexing to ensure secure and optimized database access. |
+|Reddyboina Triveni| 24110295 |Prepared the project documentation, benchmarking reports, Graphviz visualizations, and video demonstration of the complete system. |
